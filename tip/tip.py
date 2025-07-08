@@ -10,9 +10,6 @@ def dollars_to_float(d):   # $##.##
     return d
 
 
-
-
-
 def percent_to_float(p):
     p=float(p.replace('%','')) / 100
     return p
