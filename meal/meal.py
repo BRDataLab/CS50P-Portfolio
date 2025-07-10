@@ -1,11 +1,17 @@
-time = input("Enter a time")# ##.## format 7:30
-hours, minutes = (time.split(":"))
+def main()
+    time = input("Enter a time")# ##.## format 7:30
+    hours, minutes = (time.split(":"))
+    result = convert(hours, minutes)
+    print(f"Total time in hours: {result}")
+
 
 def convert(hours, minutes):
     hours = int(hours)
     minutes = (minutes/60).float()
-    print (hours + minutes)
-    return hours + minutes
+    totaltime = hours + minutes
+    print (totaltime)
+    return (totaltime)
 
 
-convert(hours, minutes)
+main()
+
