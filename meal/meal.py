@@ -7,4 +7,5 @@ def convert(hours, minutes):
     print (hours + minutes)
     return hours + minutes
 
-convert()
+
+convert(hours, minutes)
