@@ -1,5 +1,5 @@
 def main():
-    time = input("Enter a time")# ##.## format 7:30
+    time = input("Enter a time").strip()# ##.## format 7:30
     hours, minutes = (time.split(":"))
     result = convert(hours, minutes)
     print(f"Total time in hours: {result}")
