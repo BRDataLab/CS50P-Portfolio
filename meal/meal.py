@@ -1,5 +1,7 @@
 time = input("Enter a time")# ##.## format 7:30
-hours, minutes = float(time.split(":"))
-def convert(hours, minutes):
+hours, minutes = (time.split(":"))
 
-    minutes()= int(minutes)
+def convert(hours, minutes):
+    hours() = int(hours)
+    minutes()= float(minutes*/60)
+    
