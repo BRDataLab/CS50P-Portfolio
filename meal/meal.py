@@ -1,4 +1,4 @@
-def main()
+def main():
     time = input("Enter a time")# ##.## format 7:30
     hours, minutes = (time.split(":"))
     result = convert(hours, minutes)
