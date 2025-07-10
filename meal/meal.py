@@ -7,9 +7,8 @@ def main():
 
 def convert(h, m):
     hours = int(h)
-    minutes = (m/60).float()
+    minutes = float(m/60)
     totaltime = hours + minutes
-    print (totaltime)
     return (totaltime)
 
 
