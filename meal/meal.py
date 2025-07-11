@@ -16,8 +16,9 @@ def convert(h, m):
     hours = int(h)
     minutes = round(float(m)/60,2)
     totaltime = hours + minutes
+    print(totaltime)
     return (totaltime)
 
-
+if __name__ == "__main__":
 main()
 
