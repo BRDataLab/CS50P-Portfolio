@@ -17,7 +17,7 @@ def convert(time):
     h = int(hours)
     m = round(float(minutes)/60,2)
     totaltime = h + m
-    print(totaltime)
+    #print(totaltime)
     return (totaltime)
 
 if __name__ == "__main__":
