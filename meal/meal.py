@@ -1,6 +1,6 @@
 def main():
     time = input("Enter a time ").strip()
-    h
+    returnedvalue = convert(time)
 
     if returnedvalue >= 7.00 and returnedvalue <= 8.00:
             print("breakfast time")
@@ -12,10 +12,11 @@ def main():
             print("")
 
 
-def convert(h, m):
-    hours = int(h)
-    minutes = round(float(m)/60,2)
-    totaltime = hours + minutes
+def convert(time):
+    hours, minutes = time.split(":")
+    h = int(hours)
+    m = round(float(minutes)/60,2)
+    totaltime = h + m
     print(totaltime)
     return (totaltime)
 
