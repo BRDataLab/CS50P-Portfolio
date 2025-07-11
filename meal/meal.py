@@ -1,5 +1,5 @@
 def main():
-    time = input("Enter a time").strip()
+    time = input("Enter a time ").strip()
     hours, minutes = time.split(":")
     returnedvalue = convert(hours, minutes)
     if returnedvalue >= 7.00 and returnedvalue <= 8.00:
