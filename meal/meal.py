@@ -1,12 +1,12 @@
 def main():
     time = input("Enter a time").strip()# ##.## format 7:30
     hours, minutes = time.split(":")
-    totaltime = convert(hours, minutes)
-if totaltime 7.00 >= 8.00:
+    returnedvalue = convert(hours, minutes)
+if returnedvalue >= 7.00 and returnedvalue <= 8.00:
         print("breakfast time")
-elif totaltime >= 12.00 and totaltime <= 13.00:
+elif returnedvalue >= 12.00 and returnedvalue <= 13.00:
         print("lunch time")
-elif totaltime >= 18.00 and totaltime <= 19.00:
+elif returnedvalue >= 18.00 and returnedvalue <= 19.00:
         print("dinner time")
 else:
         print("")
