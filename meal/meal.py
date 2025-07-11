@@ -20,5 +20,5 @@ def convert(h, m):
     return (totaltime)
 
 if __name__ == "__main__":
-main()
+    main()
 
