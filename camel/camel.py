@@ -1,3 +1,13 @@
-def main()
-    words = input("Enter a variable in camel case")
-    for char in words:
+def main():
+    camelcase = input("camelCase: ")
+    snakecase = ""
+    for c in camelcase:
+        if c.isupper():
+          snakecase += "_"+c.lower()
+        else:
+           snakecase+= c
+
+
+    print("snakecase: ", snakecase)
+
+main()
