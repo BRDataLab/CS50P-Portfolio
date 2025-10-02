@@ -23,7 +23,8 @@ def is_valid(s):
                 return False
             first_num_index = i
 
-    if not (first_num_index is NONE and s[first_num_index:].isdigit():
+    if first_num_index is not NONE:
+        if not s[first_num_index:].isdigit():
             return False
 
     return True
