@@ -7,4 +7,6 @@ def main():
 
 
 def is_valid(s):
-    while len(s)> 2 or len(s)< 6:
+    if not (2 <= len(s) <= 6):
+        return False
+    
