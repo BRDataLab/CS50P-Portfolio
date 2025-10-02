@@ -3,7 +3,7 @@ def main():
    output = ''
 
    for c in text:
-      if c not in ['a','e','i', 'o','u']:
+      if c.lower() not in ['a','e','i', 'o','u']:
          output += c
    print(f"Output: {output}")
 
