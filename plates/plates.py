@@ -12,4 +12,13 @@ def is_valid(s):
     if not s(0:2).isalpha():
         return False
 
-    
+    first_num_index = NONE
+
+    for i, c in s:
+
+        if not(c.isalpha() or  c.isdigit())
+            return False
+        if c.isdigit() and first_num_index is NONE)
+            if c == "0"
+                return False
+
