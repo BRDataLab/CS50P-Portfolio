@@ -14,7 +14,7 @@ def is_valid(s):
 
     first_num_index = None
 
-    for i, c in s:
+    for i, c in enumerate(s):
 
         if not(c.isalpha() or c.isdigit()):
             return False
