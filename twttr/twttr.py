@@ -1,7 +1,10 @@
 def main():
    text = input("Input: ").lower()
+   output = ''
 
    for c in text:
       if c not in ['a','e','i', 'o','u']:
-         print(f"Output: {c.pop}
+         output += c
+   print(f"Output: {output}")
 
+main()
