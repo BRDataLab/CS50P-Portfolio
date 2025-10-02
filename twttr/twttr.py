@@ -1,5 +1,5 @@
 def main():
-   text = input("Input: ").lower()
+   text = input("Input: ")
    output = ''
 
    for c in text:
