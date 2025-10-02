@@ -12,18 +12,18 @@ def is_valid(s):
     if not s[0:2].isalpha():
         return False
 
-    first_num_index = NONE
+    first_num_index = None
 
     for i, c in s:
 
         if not(c.isalpha() or c.isdigit()):
             return False
-        if c.isdigit() and first_num_index is NONE:
+        if c.isdigit() and first_num_index is None:
             if c == "0":
                 return False
             first_num_index = i
 
-    if first_num_index is not NONE:
+    if first_num_index is not None:
         if not s[first_num_index:].isdigit():
             return False
 
