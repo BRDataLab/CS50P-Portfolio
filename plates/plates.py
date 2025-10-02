@@ -9,7 +9,7 @@ def main():
 def is_valid(s):
     if not (2 <= len(s) <= 6):
         return False
-    if not s(0:2).isalpha():
+    if not s[0:2].isalpha():
         return False
 
     first_num_index = NONE
