@@ -8,7 +8,7 @@ def main():
      else:
           print(f"{percent}%")
 
-def validate(frac):
+def validate():
     while True:
         try:
             frac = input("Fraction: ")# cat/2
