@@ -1,21 +1,50 @@
 def main():
+     percent = validate()
+
+     if percent <=1 :
+          print("E")
+     elif percent >= 99 :
+          print("F")
+     else:
+          print(f"{percent}%")
+
+def validate(frac):
     while True:
         try:
-            frac = input("Fraction: ").split("/") # 1/2
-            x = frac[0]
-            y = frac[1]
-            x = int(x)
-        except ValueError:
-            print(f"{x} is an invalid entry")
+            frac = input("Fraction: ")# cat/2
+            x,y = frac.split("/")
 
-        try:
+            x = int(x)
             y = int(y)
+
+            if y == 0:
+                raise ZeroDivisionError ("Invalid denominator")
+
+            if x > y:
+                raise ValueError ("Enter a numerator greater than denominator")
+
         except ValueError:
+                print("Invalid entry. provide an integer value")
+
+        except ZeroDivisionError:
                 print(f"{y} is an invalid entry")
-        if y == 0:
-            raise ZeroDivisionError ("Invalid denominator")
-            pass
-        if x > y:
-            raise ValueError ("Enter a numerator greater than denominator")
+
         else:
-            return x,y
+            percent = round((x / y) * 100)
+            return percent
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
