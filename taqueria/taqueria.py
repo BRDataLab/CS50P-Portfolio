@@ -18,8 +18,6 @@ def main():
             item = input("Item: ").strip().title()
             if item in menu:
                 total += item
-
-
-
-
         except:
+            print()
+            break
