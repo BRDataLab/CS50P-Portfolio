@@ -19,7 +19,7 @@ def main():
             if item in menu:
                 total += menu[item]
                 print(f"Total: ${total:.2f}")
-        except EORError:
+        except EOFError:
             print()
             break
 
