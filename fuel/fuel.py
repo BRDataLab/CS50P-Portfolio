@@ -17,22 +17,23 @@ def validate():
             x = int(x)
             y = int(y)
 
+            if x < 0  or y < 0:
+                raise ValueError ("Enter a positive integer")
             if y == 0:
-                raise ZeroDivisionError #("Invalid denominator")
+                raise ZeroDivisionError ("Invalid denominator")
 
             if x > y:
-                raise ValueError #("Enter a numerator greater than denominator")
+                raise ValueError ("Enter a numerator greater than denominator")
 
         except ValueError:
-               # print("Invalid entry. provide an integer value")
+               print("Invalid entry. Provide a positive integer value")
 
         except ZeroDivisionError:
-                #print(f"{y} is an invalid entry")
+                print(f"{y} is an invalid entry")
 
         else:
             percent = round((x / y) * 100)
             return percent
-
 
 main()
 
