@@ -17,7 +17,7 @@ def main():
         try:
             item = input("Item: ").strip().title()
             if item in menu:
-                total += item
+                total += menu[item]
         except:
             print()
             break
