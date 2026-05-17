@@ -15,12 +15,13 @@ while True:
         elif '/' in user_input:
             month, date, year = user_input.split("/")
             year = int(year)
+            month = int(month)
             date = int(date)
 
             if month > 12 or date > 31:
                 continue
             else:
-                print(f"{int(year)}-{month}-{date:02}")
+                print(f"{year}-{month}-{date:02}")
         else:
             continue
     except ValueError:
