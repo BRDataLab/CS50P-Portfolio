@@ -18,9 +18,9 @@ while True:
             if month > date:
                 continue
             else:
-            print(f"{int(year)}-{month}-{date:02}")
+                print(f"{int(year)}-{month}-{date:02}")
         else:
-        continue
+            continue
     except ValueError:
         print("Enter correct date format")
         continue
