@@ -7,6 +7,9 @@ while True:
             user_input = user_input.replace(',', '')
             month, date, year = user_input.split(" ")
             month = months[month]
+            year = int(year)
+            month = int(month)
+            date = int(date)
             if date > 31 or date < 1 or month > 12 or month < 1:
                 continue
             else:
