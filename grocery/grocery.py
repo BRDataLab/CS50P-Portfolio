@@ -2,7 +2,7 @@ count = {}
 grocery_list = []
 try:
     while True:
-        item = input("-").lower().strip()
+        item = input("").lower().strip()
         grocery_list.append(item)
         continue
 except EOFError:
