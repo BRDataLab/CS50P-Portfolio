@@ -15,11 +15,17 @@ while True:
             year = int(year)
             date = int(date)
 
-            if month > date
-            continue
+            if month > date:
+                continue
             else:
             print(f"{int(year)}-{month}-{date:02}")
         else:
         continue
+    except ValueError:
+        print("Enter correct date format")
+        continue
+    except EOFError:
+        print("Exiting program")
+        break
 
 
