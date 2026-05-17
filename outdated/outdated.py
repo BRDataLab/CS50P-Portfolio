@@ -5,7 +5,7 @@ while True:
         user_input = input("Date: ")
         if ',' in user_input:
             user_input = user_input.replace(',', '')
-            month, day, year = user_input.split(" ")
+            month, date, year = user_input.split(" ")
             year = int(year)
             date = int(date)
 
