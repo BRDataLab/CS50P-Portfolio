@@ -13,19 +13,19 @@ while True:
             if date > 31 or date < 1 or month > 12 or month < 1:
                 continue
             else:
-                print(f"{year}-{month}-{date:02}")
+                print(f"{year}-{month:02}-{date:02}")
 
-         elif '/' in user_input:                            # check for , in the input
+        elif '/' in user_input:                            # check for , in the input
             month, date, year = user_input.split("/")
             year = int(year)
             month = int(month)
             date = int(date)
 
-            if month > 12 or date > 31:
+            if date > 31 or date < 1 or month > 12 or month < 1:
                 continue
-            else: # check for any other incorrect input
-                print(f"{year}-{month}-{date:02}")
-        else:
+            else:
+                print(f"{year}-{month:02}-{date:02}")
+        else:           # any other incorrect format
             continue
     except ValueError:
         print("Enter correct date format")
