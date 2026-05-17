@@ -6,6 +6,8 @@ while True:
         if ',' in user_input: # check for , in the input
             user_input = user_input.replace(',', '')
             month, date, year = user_input.split(" ")
+            if month not in months:
+                continue
             month = months[month]
             year = int(year)
             month = int(month)
