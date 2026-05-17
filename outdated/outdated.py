@@ -3,7 +3,7 @@ months = {"January":1,"February":2,"March":3,"April":4,"May":5,"June":6,"July":7
 while True:
     try:
         user_input = input("Date: ")
-        if ',' in user_input:
+        if ',' in user_input: # check for , in the input
             user_input = user_input.replace(',', '')
             month, date, year = user_input.split(" ")
             year = int(year)
@@ -12,15 +12,15 @@ while True:
             if date > 31 or date < 1:
                 continue
 
-            elif '/' in user_input:
-                month, date, year = user_input.split("/")
-                year = int(year)
-                month = int(month)
-                date = int(date)
+         elif '/' in user_input: # check for , in the input
+            month, date, year = user_input.split("/")
+            year = int(year)
+            month = int(month)
+            date = int(date)
 
             if month > 12 or date > 31:
                 continue
-            else:
+            else: # check for any other incorrect input
                 print(f"{year}-{month}-{date:02}")
         else:
             continue
