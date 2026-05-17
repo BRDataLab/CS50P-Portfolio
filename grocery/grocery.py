@@ -13,4 +13,4 @@ except EOFError:
             count[i] = 1
 
 for i in sorted(count):
-    print(f"{count[i]} {i.upper()}")
+    print(count[i], i.upper())
