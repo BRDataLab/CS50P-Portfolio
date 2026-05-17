@@ -5,12 +5,12 @@ while True:
         user_input = input("Date: ")
         if ',' in user_input:
             user_input = user_input.replace(',', '')
-        month, day, year = user_input.split(" ")
-        year = int(year)
-        date = int(date)
+            month, day, year = user_input.split(" ")
+            year = int(year)
+            date = int(date)
 
-        if date > 31 or date < 1:
-            continue
+            if date > 31 or date < 1:
+                continue
 
         elif '/' in user_input:
             month, date, year = user_input.split("/")
