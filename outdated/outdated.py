@@ -15,7 +15,7 @@ while True:
             else:
                 print(f"{year}-{month}-{date:02}")
 
-         elif '/' in user_input: # check for , in the input
+         elif '/' in user_input:                            # check for , in the input
             month, date, year = user_input.split("/")
             year = int(year)
             month = int(month)
