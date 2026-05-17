@@ -6,11 +6,11 @@ while True:
         if ',' in user_input: # check for , in the input
             user_input = user_input.replace(',', '')
             month, date, year = user_input.split(" ")
-            year = int(year)
-            date = int(date)
-
-            if date > 31 or date < 1:
+            month = months[month]
+            if date > 31 or date < 1 or month > 12 or month < 1:
                 continue
+            else:
+                print(f"{year}-{month}-{date:02}")
 
          elif '/' in user_input: # check for , in the input
             month, date, year = user_input.split("/")
