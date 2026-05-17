@@ -14,6 +14,7 @@ while True:
                 continue
             else:
                 print(f"{year}-{month:02}-{date:02}")
+                break
 
         elif '/' in user_input:                            # check for , in the input
             month, date, year = user_input.split("/")
@@ -25,6 +26,7 @@ while True:
                 continue
             else:
                 print(f"{year}-{month:02}-{date:02}")
+                break
         else:           # any other incorrect format
             continue
     except ValueError:
