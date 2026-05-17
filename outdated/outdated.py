@@ -12,11 +12,11 @@ while True:
             if date > 31 or date < 1:
                 continue
 
-        elif '/' in user_input:
-            month, date, year = user_input.split("/")
-            year = int(year)
-            month = int(month)
-            date = int(date)
+            elif '/' in user_input:
+                month, date, year = user_input.split("/")
+                year = int(year)
+                month = int(month)
+                date = int(date)
 
             if month > 12 or date > 31:
                 continue
