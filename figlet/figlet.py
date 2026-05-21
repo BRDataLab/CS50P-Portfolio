@@ -10,12 +10,11 @@ if len(sys.argv) == 1:
     print(random_font)
 
 elif len(sys.argv) ==3 and sys.argv[1] not in ['-f','---font']:
-    print("error: missing '-f' or '---font'")
-    sys.exit()
+    sys.exit("error: missing '-f' or '---font'")
+
 
 elif len(sys.argv) == 3 and sys.argv[2] not in figlet.getFonts():
-    print("error: font not found")
-    sys.exit()
+    sys.exit("error: font not found")
 
 else:
     font_command = sys.argv[2]
