@@ -14,7 +14,9 @@ while True:
         break
 
 if len(list) > 1:
-    print("Adieu, adieu, to", p.join((list)))
+    print("\n 
+    print("\n Adieu, adieu, to", end=" ")
+    #print("Adieu, adieu, to", p.join((list)))
 
 else:
     for name in list:
