@@ -12,9 +12,9 @@ while True:
 
     except EOFError:
         break
-
+print("\n" )
 if len(list) > 1:
-    print("\n" )
+
     print("Adieu, adieu, to", p.join((list)))
     #print("Adieu, adieu, to", p.join((list)))
 
