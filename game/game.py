@@ -12,7 +12,7 @@ while True:
                 guess = int(input("Guess: "))#1
             except ValueError:
                 continue
-            if guess >= 0:
+            if guess >= 1:
                 if guess > random_num:
                     print("Too large!")
                     continue
