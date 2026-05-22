@@ -9,14 +9,12 @@ while True:
         list.append(name)
         continue
 
-
     except EOFError:
+        print("\n")
         break
-print("\n" )
-if len(list) > 1:
 
+if len(list) > 1:
     print("Adieu, adieu, to", p.join((list)))
-    #print("Adieu, adieu, to", p.join((list)))
 
 else:
     for name in list:
