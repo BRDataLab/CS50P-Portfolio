@@ -15,6 +15,8 @@ def main():
             try:
                 answer = int(input(f"{x} + {y} = "))
             except ValueError:
+                error_count+=1
+                print("EEE")
                 continue
             if answer == right_answer:
                 question_count+=1
