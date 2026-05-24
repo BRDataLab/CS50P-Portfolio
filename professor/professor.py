@@ -32,7 +32,10 @@ def main():
 
 def get_level():
     while True:
-        level = int(input("Level: "))
+        try:
+            level = int(input("Level: "))
+        except ValueError:
+            continue
         if level not in [1,2,3]:
             continue
         else:
