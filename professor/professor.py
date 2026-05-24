@@ -26,9 +26,9 @@ def main():
             else:
                 error_count+=1
                 print("EEE")
-                if error_count == 3:
-                    print(f"{x} + {y} = {right_answer} ")
-                    question_count+=1
+        if error_count == 3:
+            print(f"{x} + {y} = {right_answer} ")
+            question_count+=1
 
     print(f"Score: {score} ")
 
