@@ -6,9 +6,9 @@ def main():
     try:
         num_to_convert = float(sys.argv[1])
     except IndexError:
-         sys.exit("Too few arguments")
+         sys.exit("Missing command-line argument")
     except ValueError:
-        sys.exit("Enter a valid input")
+        sys.exit("Command-line argument is not a number")
 
 
     try:
@@ -24,7 +24,7 @@ def main():
     dataset = coincap["data"]
 
     exchange_rate = float(dataset["priceUsd"])
-    
+
     value = num_to_convert * exchange_rate
     print(f"${value:,.4f}")
 
