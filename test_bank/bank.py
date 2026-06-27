@@ -1,7 +1,7 @@
 def main():
     greet = input("Enter a greeting: ")
     amount = value(greet)
-      print(f"${value(amount)}")
+    print(f"${value(amount)}")
 
 def value(greeting):
     greeting = greeting.lower()
