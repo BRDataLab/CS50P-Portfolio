@@ -1,35 +1,13 @@
-def main():
-    plate = input("Plate: ")
+import pytest
+from plates import is_valid
 
-    if is_valid(plate):
-        print("Valid")
-    else:
-        print("Invalid")
-
-
-def is_valid(s):
-    if len(s) < 2 or len(s) > 6:
-        return False
-    if not s[0:2].isalpha():
-        return False
-
-    if not s.isalnum():
-        return False
-
-    numbers_started = False
-
-    for c in s:
-        if c.isdigit():
-
-            if numbers_started == False and c == "0":
-                return False
-
-            numbers_started = True
-
-        elif numbers_started == True and c.isalpha():
-            return False
-
-    return True
-
-if __name__ == "__main__":
-    main()
+def test_min_letters_and_Strts_alph():
+    assert is_valid("CS50") == True
+def test_not_start_with_zero():
+    assert is_valid("CS05") == False
+def test_not_end_with_alph():
+    assert is_valid("CS50P") == False
+def test_no_spl_chars():
+    assert is_valid("PI3.14") == False
+def test_max_letters_six():
+    assert is_valid("OUTATIME") == False
