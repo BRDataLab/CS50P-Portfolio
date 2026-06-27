@@ -20,11 +20,11 @@ def is_valid(s):
 
     for c in s:
         if c.isdigit():
-                
-                if numbers_started == False and c == "0":
-                    return False
 
-                numbers_started = True
+            if numbers_started == False and c == "0":
+                return False
+
+            numbers_started = True
 
         elif numbers_started == True and c.isalpha():
             return False
