@@ -8,8 +8,7 @@ def main():
 
 def parse(s):
 
-   # pattern = r"<iframe src=\"https?://(?:www\.)?youtube.com/embed/(.+)\"></iframe>"
-    pattern = r"src=\"https?://(?:www\.)?youtube\.com/embed/([A-Za-z0-9_-]+)\""
+    pattern = r"<iframe[]*src=\"https?://(?:www\.)?youtube\.com/embed/([A-Za-z0-9_-]+)\""
     match = re.search(pattern, s)
 
     if not match:
