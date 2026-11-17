@@ -1,6 +1,6 @@
 # Online Shop Customer Sales Report
 
-#### Video Demo: <URL HERE>
+#### Video Demo: https://youtu.be/XCqyysc4AB8
 
 #### Description:
 
