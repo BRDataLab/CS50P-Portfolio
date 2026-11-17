@@ -501,9 +501,7 @@ def main():
                 print(f"{column}: {count} error")
             else:
                 print(f"{column}: {count} errors")
-    else:
-        print("\nError Summary: No errors found")
-    if errors:
+
         return
 
 
