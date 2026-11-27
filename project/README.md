@@ -1,4 +1,4 @@
-# Online Shop Customer Sales Report
+# CSV Data Validator
 
 #### Video Demo: https://youtu.be/XCqyysc4AB8
 
@@ -71,6 +71,4 @@ All six tests pass successfully.
 
 The project uses Python's standard library for CSV processing, data validation, calculations and email functionality.
 
-Pytest is the only external package required. It is listed in requirements.txt and can be installed using:
-
-pip install -r requirements.txt
+Pytest is the only external package required.
